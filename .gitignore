@@ -1,0 +1,27 @@
+# Only reviewed application and deployment source is published.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/deployment/
+/deployment/*
+!/deployment/docker-compose.yml
+!/deployment/dashboard.blade.php
+!/deployment/snipeit-ui.css
+!/deployment/yueyue-favicon.ico
+!/deployment/yueyue-favicon-preview.png
+!/deployment/setup-local.ps1
+
+# Never publish local secrets, business records, or generated data.
+**/.env
+**/.env.*
+**/*.sql
+**/*.csv
+**/*.xls
+**/*.xlsx
+**/*.db
+**/*.db-*
+**/storage/
+**/backups/
+**/import/
+**/data/

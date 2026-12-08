@@ -1,0 +1,311 @@
+/* Snipe-IT workspace theme. Accent follows Branding > Header Color. */
+
+/* Keep unused inventory modules out of daily navigation. */
+#accessories-sidenav-option,
+#consumables-sidenav-option,
+#components-sidenav-option,
+#kits-sidenav-option,
+li:has(> a[href$="/licenses"]),
+li:has(> a[href$="/licenses/create"]),
+li:has(> a[href$="/accessories"]),
+li:has(> a[href$="/accessories/create"]),
+li:has(> a[href$="/consumables"]),
+li:has(> a[href$="/consumables/create"]),
+li:has(> a[href$="/components"]),
+li:has(> a[href$="/components/create"]),
+li:has(> a[href$="/kits"]),
+li:has(> a[href$="/reports/licenses"]),
+li:has(> a[href$="/reports/accessories"]),
+.col-lg-2:has(> a[href$="/licenses"]),
+.col-lg-2:has(> a[href$="/accessories"]),
+.col-lg-2:has(> a[href$="/consumables"]),
+.col-lg-2:has(> a[href$="/components"]) {
+  display: none !important;
+}
+
+footer.main-footer,
+body:has(#setting-search) section.content .box:has(> .box-body > .row-new-striped),
+.sidebar-menu li > a > i:not(.pull-right) {
+  display: none !important;
+}
+
+/* One clear Chinese type family across headings, modules and controls. */
+[data-theme] body,
+[data-theme] h1,
+[data-theme] h2,
+[data-theme] h3,
+[data-theme] h4,
+[data-theme] h5,
+[data-theme] h6,
+[data-theme] .box-title,
+[data-theme] .sidebar-menu a,
+[data-theme] .main-header a,
+[data-theme] .admin.box .name,
+[data-theme] .admin.box .index-block,
+[data-theme] .table,
+[data-theme] .btn,
+[data-theme] .form-control,
+[data-theme] .label,
+[data-theme] .badge {
+  font-family: "Noto Sans SC", "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", sans-serif !important;
+}
+
+/* Warm workspace and restrained type. */
+[data-theme="light"] body,
+[data-theme="light"] .content-wrapper,
+[data-theme="light"] .right-side {
+  background: #f7f6f2 !important;
+  color: #252b29;
+  font-family: "Noto Sans SC", "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+}
+
+[data-theme="light"] .content-header {
+  padding: 24px 29px 17px;
+}
+
+[data-theme="light"] .content-header h1,
+[data-theme="light"] .content-header .pagetitle {
+  color: #202624 !important;
+  font-size: 25px !important;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+
+[data-theme="light"] section.content {
+  padding-left: 28px;
+  padding-right: 28px;
+}
+
+/* Clear header, with the chosen accent as a fine edge. */
+[data-theme="light"] .main-header .navbar,
+[data-theme="light"] .main-header .logo {
+  background: #ffffff !important;
+  border-bottom: 1px solid #dedfdb !important;
+  box-shadow: none !important;
+}
+
+[data-theme="light"] .main-header .navbar {
+  border-top: 3px solid var(--main-theme-color) !important;
+}
+
+[data-theme="light"] .main-header .navbar .nav.navbar-nav,
+[data-theme="light"] .main-header .navbar-custom-menu,
+[data-theme="light"] .main-header .navbar .nav > li > a {
+  background: transparent !important;
+}
+
+[data-theme="light"] .main-header .navbar a,
+[data-theme="light"] .main-header .navbar .sidebar-toggle,
+[data-theme="light"] .main-header .logo {
+  color: #2a302e !important;
+}
+
+[data-theme="light"] .main-header .navbar a:hover,
+[data-theme="light"] .main-header .navbar a:focus {
+  background: #f0f2ee !important;
+  color: var(--main-theme-color) !important;
+}
+
+/* Dark, quiet navigation with a clear active state. */
+[data-theme="light"] .main-sidebar,
+[data-theme="light"] .left-side,
+[data-theme="light"] .sidebar,
+[data-theme="light"] .sidebar-menu li,
+[data-theme="light"] .sidebar-menu .treeview-menu {
+  background: #242b2a !important;
+}
+
+[data-theme="light"] .main-sidebar {
+  border-right: 1px solid #1d2422;
+}
+
+[data-theme="light"] .sidebar-menu > li > a,
+[data-theme="light"] .sidebar-menu .treeview-menu > li > a {
+  color: #d8dfdc !important;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  border-left: 3px solid transparent !important;
+  border-radius: 0 7px 7px 0;
+}
+
+[data-theme="light"] .sidebar-menu > li > a {
+  margin: 2px 10px 2px 0;
+}
+
+[data-theme="light"] .sidebar-menu .treeview-menu > li > a {
+  margin: 1px 10px 1px 0;
+}
+
+[data-theme="light"] .sidebar-menu li > a:hover,
+[data-theme="light"] .sidebar-menu li.active > a {
+  background: #35403d !important;
+  color: #ffffff !important;
+  border-left-color: var(--main-theme-color) !important;
+}
+
+[data-theme="light"] .sidebar-menu .badge {
+  background: #3c4744 !important;
+  color: #e4eae7 !important;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+/* Flat panels with a strong content hierarchy. */
+[data-theme="light"] .box,
+[data-theme="light"] .small-box,
+[data-theme="light"] .info-box {
+  background: #ffffff !important;
+  border: 1px solid #e3e5df !important;
+  border-radius: 9px !important;
+  box-shadow: none !important;
+}
+
+[data-theme="light"] .box-header {
+  padding: 15px 19px;
+  border-bottom: 1px solid #edf0ea !important;
+}
+
+[data-theme="light"] .box-title {
+  color: #202624;
+  font-weight: 650;
+}
+
+[data-theme="light"] .box-body {
+  color: #333b38;
+}
+
+/* Compact settings cards instead of oversized icon tiles. */
+[data-theme="light"] .admin.box {
+  height: 110px !important;
+}
+
+[data-theme="light"] .admin.box .box-body {
+  padding: 18px 20px;
+  text-align: left;
+}
+
+[data-theme="light"] .admin.box .box-body h5 {
+  margin: 0;
+}
+
+[data-theme="light"] .admin.box .box-body h5 br {
+  display: none;
+}
+
+[data-theme="light"] .admin.box .box-body h5 a i {
+  display: inline-block;
+  width: 31px;
+  margin-right: 9px;
+  color: var(--main-theme-color);
+  font-size: 25px;
+  vertical-align: middle;
+}
+
+[data-theme="light"] .admin.box .box-body h5 .name {
+  color: #25302c;
+  font-size: 16px;
+  font-weight: 650;
+}
+
+[data-theme="light"] .admin.box .box-body .index-block {
+  margin: 7px 0 0 40px;
+  color: #69726d;
+  text-align: left;
+}
+
+[data-theme="light"] .admin.box.box-danger .box-body h5 a i,
+[data-theme="light"] .admin.box.box-danger .box-body h5 .name {
+  color: #b34137;
+}
+
+/* Calm controls. Primary actions carry the selected theme color. */
+[data-theme="light"] .btn,
+[data-theme="light"] .form-control,
+[data-theme="light"] .select2-selection,
+[data-theme="light"] .dropdown-menu,
+[data-theme="light"] .pagination > li > a {
+  border-radius: 7px !important;
+  box-shadow: none !important;
+}
+
+[data-theme="light"] .btn-primary,
+[data-theme="light"] .btn-info,
+[data-theme="light"] .pagination > .active > a {
+  background: var(--main-theme-color) !important;
+  border-color: var(--main-theme-color) !important;
+  color: #ffffff !important;
+}
+
+[data-theme="light"] .btn-primary:hover,
+[data-theme="light"] .btn-info:hover {
+  filter: brightness(0.88);
+}
+
+[data-theme="light"] .btn-default {
+  background: #ffffff !important;
+  color: #34403b !important;
+  border-color: #d9ded8 !important;
+}
+
+[data-theme="light"] .btn-default:hover {
+  background: #f1f4ef !important;
+}
+
+[data-theme="light"] .form-control,
+[data-theme="light"] .select2-selection {
+  border-color: #cfd6ce !important;
+}
+
+[data-theme="light"] .form-control:focus,
+[data-theme="light"] .select2-container--focus .select2-selection {
+  border-color: var(--main-theme-color) !important;
+  box-shadow: 0 0 0 3px rgba(31, 107, 98, 0.13) !important;
+}
+
+/* Asset lists: clearer columns, less visual noise. */
+[data-theme="light"] .table > thead > tr > th,
+[data-theme="light"] .fixed-table-container thead th {
+  background: #f1f3ee !important;
+  color: #4c5852 !important;
+  font-weight: 650;
+  border-bottom: 1px solid #dfe5dc !important;
+}
+
+[data-theme="light"] .table > tbody > tr > td {
+  border-top: 1px solid #edf0e9 !important;
+  vertical-align: middle;
+}
+
+[data-theme="light"] .table-striped > tbody > tr:nth-of-type(odd),
+[data-theme="light"] .table-striped > tbody > tr:nth-of-type(even) {
+  background: #ffffff !important;
+}
+
+[data-theme="light"] .table-hover > tbody > tr:hover {
+  background: #f4f8f4 !important;
+}
+
+[data-theme="light"] a:not(.btn):not(.text-danger):not(.link-danger) {
+  color: var(--main-theme-color);
+}
+
+[data-theme="light"] a:not(.btn):not(.text-danger):not(.link-danger):hover {
+  color: var(--main-theme-color);
+}
+
+[data-theme="dark"] .box,
+[data-theme="dark"] .small-box,
+[data-theme="dark"] .info-box {
+  border-radius: 9px !important;
+}
+
+@media (max-width: 767px) {
+  [data-theme="light"] .content-header {
+    padding: 18px 15px 12px;
+  }
+
+  [data-theme="light"] section.content {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}
